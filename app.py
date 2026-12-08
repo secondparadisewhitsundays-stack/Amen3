@@ -42,7 +42,7 @@ def handler(event):
     }
 
 
-if __name__ == "__main__":
+if True:
     if runpod is None:
         raise SystemExit("runpod 未安装；本地直接跑评测用 `python3 runner.py`")
     runpod.serverless.start({"handler": handler})
